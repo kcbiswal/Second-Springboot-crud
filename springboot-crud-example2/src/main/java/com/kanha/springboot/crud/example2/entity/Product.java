@@ -13,9 +13,9 @@ import lombok.NoArgsConstructor;
 public class Product {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    int id;
-    String name;
-    int quantiy;
-    double price;
+   private int id;
+   private String name;
+   private int quantiy;
+   private double price;
 
 }
